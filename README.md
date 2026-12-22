@@ -2,6 +2,8 @@
 
 A modern, responsive real estate homepage built with **Next.js (App Router)**, **TypeScript**, and **Tailwind CSS**.
 
+**Live Demo:** https://investo-xpert-sigma.vercel.app/
+
 ## Features
 
 - **Navigation & Hero Search** — Responsive header with mobile menu drawer, property search supporting **Buy**, **Rent**, and **AI** modes, property type selector, location search input, and key platform metrics.
